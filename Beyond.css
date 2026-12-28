@@ -148,9 +148,13 @@ main {
     color: #263d2b;
 }
 
+.category img:hover {
+	width: 239px
+}
+
 .category img {
-    width: 96%;
-    height: 125px;
+    width: 233px;
+    height: 126px;
     margin: 5px auto;
     border-radius: 9px;
 }
