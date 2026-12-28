@@ -40,6 +40,10 @@ body {
     width: 45%;
 }
 
+.navigation a:hover {
+	text-decoration:underline;
+}
+
 .navigation a {
     color: white;
     text-decoration: none;
@@ -53,34 +57,54 @@ body {
     font-size: 13px;
 }
 
-.hero {
-    width: 84%;
-    height: 250px;
-    margin: 15px auto 12px;
-    background-image: url("images/hero-waterfall.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    border: 2px solid #e8dfce;
-    border-radius: 18px;
+main {
+	margin-top:6%
 }
 
-.hero-content {
-    padding: 25px 35px;
+.sec {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    border: 2px solid white;
+    border-radius: 20px;
+    margin: 10px auto;
+    width: 85%;
+}
+
+.sec-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1200px;
+    height: 350px;
+}
+
+.sec-content {
+    position: relative;
+    padding: 30px;
     color: white;
 }
 
-.hero h1 {
-    font-size: 38px;
-    margin-bottom: 8px;
+.sec-content h1 {
+    font-size: 36px;
+    color: white;
+	margin-top:12%
 }
 
-.category video {
-    display: block;
-    width: 96%;
-    height: 125px;
-    margin: 5px auto;
-    border-radius: 9px;
+.explore-button:hover {
+	background-color:white;
+	color:black;
+}
+
+.explore-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    border: 2px solid white;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.3);
 }
 
 .explore-button {
@@ -146,28 +170,34 @@ body {
 }
 
 .closing {
-    width: 84%;
-    height: 125px;
-    margin: auto;
-    background-image: url("images/sunset-meadow.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    border: 2px solid #e8dfce;
-    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid white;
+    border-radius: 20px;
+    margin: 10px auto;
+    width: 85%;
+    padding: 25px 20;
     text-align: center;
-    padding: 10px;
-    color: #263d2b;
 }
 
-.closing h2 {
-    font-size: 26px;
-    margin: 5px;
+.closing::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
 }
 
+.closing h2,
 .closing p {
-    font-size: 14px;
-    margin: 8px;
+    position: relative;
+    color: white;
+}
+
+.over:hover {
+	font-size:25px
 }
 
 .closing-button {
@@ -192,4 +222,105 @@ body {
     display: inline-block;
     margin: 8px 35px;
     font-size: 13px;
+}
+
+.about-content {
+    width: 85%;
+    margin: 10px auto;
+    padding: 35px;
+    background-color: #FFF9EE;
+    color: #29432F;
+    border: 2px solid white;
+    border-radius: 20px;
+}
+
+.about-content h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    font-size: 17px;
+    margin: 18px 10px;
+}
+
+.about-content .letter-ending {
+    text-align: right;
+    margin-top: 35px;
+    font-size: 18px;
+}
+
+.floral-intro {
+    width: 85%;
+    margin: 15px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #FFF9EE;
+    color: #29432F;
+    border: 2px solid white;
+    border-radius: 20px;
+}
+
+.floral-intro h1 {
+    font-size: 32px;
+}
+
+.floral-intro p {
+    font-size: 16px;
+}
+.discovery {
+    width: 85%;
+    margin: 20px auto;
+    display: flex;
+    gap: 8px;
+    color: #29432F;
+}
+
+.discovery-image {
+    width: 40%;
+    height: 260px;
+    position: relative;
+    border: 2px solid #FFF9EE;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.discovery-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.discovery-image h3 {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 8px;
+}
+
+.discovery-info {
+    width: 65%;
+    padding: 20px;
+    background-color: #FFF9EE;
+    border: 2px solid white;
+    border-radius: 18px;
+    color: #29432F;
+}
+
+.discovery-info h2 {
+    opacity: 1;
+}
+
+.discovery-info p {
+    opacity: 0;
+}
+
+.discovery-image:hover + .discovery-info p {
+    opacity: 1;
+}
+
+.reverse {
+    flex-direction: row-reverse;
 }
